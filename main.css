@@ -1,0 +1,272 @@
+/* disable font-resizing feature of mobile browsers */
+html * {max-height:1000000px;}
+
+/* hyperlink text */
+a:link{
+	color: #BA0C2F;
+  text-decoration: underline;
+}
+
+a:visited{
+	color: #BA0C2F;
+  text-decoration: underline;
+}
+
+a:hover{
+	color: #BA0C2F;
+  text-decoration: none;
+}
+
+a:active{
+	color: #BA0C2F;     
+  text-decoration: none;
+}                                          
+                                           
+/* overall frame */                      
+#frame{                                  
+  width: 800px;                            
+  margin-top: 0px;                         
+  margin-right: auto;                      
+  margin-bottom: 0px;                      
+  margin-left: auto;                       
+  font-family: sans-serif;                 
+}                                          
+                                           
+/* navigation bar */                       
+#navi{
+  width: 800px;                            
+  height: 30px;
+  display: inline-block;                   
+  float: left;                             
+  margin: 0px;                         
+}                                          
+
+button{
+  cursor: pointer;
+}
+
+/* The container <div> - needed to position the dropdown content */
+.dropdown {
+  position: relative;
+  display: inline-block;
+  border: none;
+  width: 200px;
+  font-size: 16px;
+  margin: 0px;
+}
+                                           
+/* dropdown button */                      
+.dropbtn {
+  color: #FFFFFF;               
+  background-color: #BA0C2F;
+  padding: 0px;
+  font-size: 16px;
+  border: none;
+  outline: 1px solid #FFFFFF;
+  border-top-right-radius: 10px;
+  width: 198px;
+  height: 30px;
+  margin-left: 1px;
+  margin-right: 1px;
+}
+
+/* change the dropdown button on hover */
+.dropdown:hover .dropbtn {
+  color: #BA0C2F;
+  background-color: #FFFFFF;
+  border: none;
+  outline: 1px solid #BA0C2F;
+  transition-property: color, background-color, outline;
+  transition: 0.3s;
+}
+
+/* dropdown content (hidden by default) */
+.dropdown-content {
+  max-height: 0px;
+  overflow: hidden;
+  position: absolute;
+  font-size: 16px;
+  color: #BA0C2F;
+  background-color: #FFFFFF;
+  width: 198px;
+  border: none;
+  box-shadow: 0px 4px 8px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+  border-bottom-left-radius: 10px;
+  margin-left: 1px;
+  margin-right: 1px;
+}
+
+/* show the dropdown menu on hover */
+.dropdown:hover .dropdown-content{
+  display: block;
+  outline: 1px solid #BA0C2F;
+  max-height: 300px;
+  transition: 0.3s;
+}
+
+/* links inside the dropdown */
+.dropdown-content a {
+  color: #BA0C2F;
+  padding: 8px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a.last {
+  color: #BA0C2F;
+  padding: 8px;
+  text-decoration: none;
+  display: block;
+  border-bottom-left-radius: 10px;
+}
+
+/* change color of dropdown links on hover */
+.dropdown-content a:hover{
+  color: #FFFFFF;
+  background-color: #BA0C2F;
+}
+
+/* banner block */
+#banner{                                     
+  width: 800px;                            
+  min-height: 90px;
+  margin: 0px;
+  float: left;                             
+  display: inline-block;
+  font-size: 16px;
+}                                          
+
+/* banner content */                      
+.banner-content{
+  float: left;                             
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 398px;                            
+  height: 100px;                            
+  padding: 0px;
+  margin-left:1px;
+  margin-right:1px;
+  outline: 1px solid #FFFFFF;
+  border-top-right-radius: 10px;
+  color: #FFFFFF;               
+  background-color: #BA0C2F;
+}
+
+.banner-static{
+  float: left;                             
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 398px;                            
+  height: 100px;                            
+  padding: 0px;
+  margin-left:1px;
+  margin-right:1px;
+  outline: 1px solid #FFFFFF;
+  border-top-right-radius: 10px;
+  color: #FFFFFF;               
+  background-color: #BA0C2F;
+}
+
+.banner-content:hover{
+  color: #BA0C2F;
+  background-color: #FFFFFF;
+  outline: 1px solid #BA0C2F;
+  transition-property: background-color, color, outline;
+  transition: 0.3s;
+}
+
+/* links inside the banner */
+.banner-static a {
+  color: white;
+  text-decoration: underline;
+}
+
+.banner-static a:hover {
+  text-decoration: none;
+}
+
+/* container for pictures */
+.image-container{
+  width: 800px;
+  float: left;                             
+  border: none;
+  margin: 1px;
+  padding: 0px;                         
+}
+
+/* remove extra space after picture */
+img{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+/* body text styles */
+#body-text{
+  width: 798px;
+  min-height: 200px;
+  margin-left: 1px;
+  margin-right: 1px;
+  margin-top: 1px;
+  margin-bottom: 10px;
+  background-color: #EAEAEA;
+  padding-top: 20px;
+  padding-right: 0px;
+  padding-bottom: 50px;
+  padding-left: 0px;
+  border: none;
+  display: inline-block;                   
+}
+
+#body-text h3{
+  color: #343A40;
+  margin-left: 100px;
+  margin-right: 100px;
+  width: 600px;
+}
+
+#body-text h4{
+  color: #BA0C2F;
+  margin-top: 32px;
+  margin-left: 100px;
+  margin-right: 100px;
+  width: 600px;
+}
+
+#body-text p{
+  color: #343A40;
+  margin-left: 100px;
+  margin-right: 100px;
+  width: 600px;
+  padding-bottom:0px;
+}
+
+#body-text p.hang{
+  color: #343A40;
+  margin-left: 100px;
+  margin-right: 100px;
+  width: 600px;
+  padding-left: 22px;
+  text-indent: -22px;
+  padding-bottom:0px;
+}
+
+/* highlighting text */
+.hl{
+  color: #BA0C2F;
+}
+
+.hlbf{
+  color: #BA0C2F;
+  font-weight: bold;
+}
+
+/* tabular layout */
+#body-text td{
+  vertical-align: top;
+  padding-bottom: 30px;
+}
