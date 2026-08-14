@@ -39,3 +39,28 @@ class MyNavbar extends HTMLElement
 }
 
 customElements.define('my-navbar', MyNavbar);
+
+class MyBanner extends HTMLElement 
+{
+  connectedCallback() 
+  {
+    this.innerHTML = `
+      <div id="banner">
+        <a href="./index.html"><div class="banner-content" style="font-size:20px;">
+          <b>Yang Liu Ph.D.</b>
+        </div></a><!--
+        --><div class="banner-static">
+            <p>
+            Department of Human Development &#38;<br>
+            Quantitative Methodology<br>
+            Office: 3304R Benjamin Bldg<br>
+            Phone: (301) 314-1126<br>
+            Email: <a href="mailto:yliu87@umd.edu">yliu87@umd.edu</a><br>
+            </p>
+        </div>
+      </div>
+    `;
+  }
+}
+
+customElements.define('my-banner', MyBanner);
