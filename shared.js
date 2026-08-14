@@ -55,7 +55,7 @@ class MyBanner extends HTMLElement
             Quantitative Methodology<br>
             Office: 3304R Benjamin Bldg<br>
             Phone: (301) 314-1126<br>
-            Email: <a href="mailto:yliu87@umd.edu">yliu87@umd.edu</a><br>
+            Email: <a href="mailto:yliu87@umd.edu">yliu87@umd.edu</a>, <a href="mailto:liu.13650@osu.edu">liu.13650@osu.edu</a><br>
             </p>
         </div>
       </div>
