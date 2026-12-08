@@ -51,11 +51,10 @@ class MyBanner extends HTMLElement
         </div></a><!--
         --><div class="banner-static">
             <p>
-            Department of Human Development &#38;<br>
-            Quantitative Methodology<br>
-            Office: 3304R Benjamin Bldg<br>
-            Phone: (301) 314-1126<br>
-            Email: <a href="mailto:yliu87@umd.edu">yliu87@umd.edu</a>, <a href="mailto:liu.13650@osu.edu">liu.13650@osu.edu</a><br>
+            Department of Psychology<br>
+            The Ohio State University<br>
+            Office: 230 Lazenby Hall<br>
+            Email: <a href="mailto:liu.13650@osu.edu">liu.13650@osu.edu</a><br>
             </p>
         </div>
       </div>
